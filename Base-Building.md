@@ -17,5 +17,9 @@ You will not be able to place these at populated areas. (Military's, Trader's, C
 
 3. Build your base! 
 
+***
+### How does building work?!
+
+If your looking for a tutorial on how to build on our server, we highly recommend you watch [THIS YOUTUBE VIDEO](https://www.youtube.com/watch?v=eLuLyq70z4I) video for an in-depth guide on how to build.
 
 
