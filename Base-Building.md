@@ -26,3 +26,24 @@ For crafting recipes for everything build related, please see the [BaseBuildingP
 
 If you are still stuck, please open a ticket on our [Discord](https://discord.gg/b3KfHaVHyb)
 
+***
+### TOOLS
+
+ All tools that are necessary to set up a base:
+* Hatchet or Splitting Axe
+* Hammer
+* Handsaw
+* Shovel
+* Nails
+* Planks
+* Logs
+* Workbench
+* Blueprint Book
+
+***
+
+### LOCKING YOUR BASE
+
+To lock your doors, hatches and tents (Including car tents) you will need a codelock!
+
+You can find these around the map, or you can purchase one from one of the traders.  
