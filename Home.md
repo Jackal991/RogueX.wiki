@@ -10,7 +10,7 @@ Welcome to the RogueX DayZ Server Wiki, your essential guide to thriving in a po
 ***
 
 ### Bases
-* Base Building
+* [Base Building](https://github.com/Jackal991/RogueX/wiki/Base-Building)
 * Base Raiding
 
 
