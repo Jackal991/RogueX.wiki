@@ -47,3 +47,7 @@ If you are still stuck, please open a ticket on our [Discord](https://discord.gg
 To lock your doors, hatches and tents (Including car tents) you will need a codelock!
 
 You can find these around the map, or you can purchase one from one of the traders.  
+
+### BASE BUILDING RULES
+
+For all the base building/raiding rules. Please see our discord channel [HERE](https://discord.com/channels/1134247545762238566/1136754591933939814/1136758878986584177)
