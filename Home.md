@@ -1,4 +1,4 @@
-<centre>![](https://media.discordapp.net/attachments/1134247546177458180/1138182334638735410/image.png?width=468&height=468)<centre>
+<p align="center">![](https://media.discordapp.net/attachments/1134247546177458180/1138182334638735410/image.png?width=468&height=468)</p>
 
 
 
