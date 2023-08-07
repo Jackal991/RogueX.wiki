@@ -15,3 +15,4 @@ Welcome to the RogueX DayZ Server Wiki, your essential guide to thriving in a po
 
 
 ### Weapons and Attachments
+* Weapon Customization (Weapon Trader)
