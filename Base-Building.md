@@ -9,7 +9,13 @@ On RogueX we use BaseBuildingPlus building.
 
 To create a territory you will head over to the building trader, and purchase a "Flag Pole Kit" (Territory Claim Kit) 
 You will not be able to place these at populated areas. (Military's, Trader's, Coastal towns etc) 
+![](https://ibb.co/6ZnQBPx)
 
 Once the flag has been deployed, scroll on the flag you have just placed until you find "Create Territory".
 
+![](https://ibb.co/w03WhmZ)
+
 From here you will create a territory name and then you will have a plot of land to build on. (Note we are running a 50m radius at the moment from the flag pole)
+
+![](https://ibb.co/pvTyhz1)
+
