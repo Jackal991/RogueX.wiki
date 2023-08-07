@@ -12,3 +12,6 @@ Welcome to the RogueX DayZ Server Wiki, your essential guide to thriving in a po
 ### Bases
 * Base Building
 * Base Raiding
+
+
+### Weapons and Attachments
