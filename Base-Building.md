@@ -22,4 +22,7 @@ You will not be able to place these at populated areas. (Military's, Trader's, C
 
 If your looking for a tutorial on how to build on our server, we highly recommend you watch [THIS YOUTUBE VIDEO](https://www.youtube.com/watch?v=eLuLyq70z4I) video for an in-depth guide on how to build.
 
+For crafting recipes for everything build related, please see the [BaseBuildingPlus Recipes WIKI  ](https://basebuildingplus.fandom.com/wiki/Building_Recipes)
+
+If you are still stuck, please open a ticket on our [Discord](https://discord.gg/b3KfHaVHyb)
 
