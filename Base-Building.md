@@ -13,7 +13,7 @@ You will not be able to place these at populated areas. (Military's, Trader's, C
 
 1. Once the flag has been deployed, scroll on the flag you have just placed until you find "Create Territory".
 
-2. From here you will create a territory name and then you will have a plot of land to build on. (Note we are running a 50m radius at the moment from the flag pole)
+2. From here you will create a territory name and then you will have a plot of land to build on. (Note we are running a 150m radius at the moment from the flag pole)
 
 3. Build your base! 
 
